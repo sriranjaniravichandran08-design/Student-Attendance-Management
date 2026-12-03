@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="page-header">
+            <h1>Student Attendance</h1>
+            <p>Add students and record their attendance.</p>
+        </header>
+
+        <section class="card" aria-labelledby="add-student-heading">
+            <h2 id="add-student-heading">Add a student</h2>
+            <form id="student-form">
+                <div class="form-fields">
+                    <label>
+                        Student name
+                        <input id="student-name" name="studentName" type="text"
+                            placeholder="e.g. Alex Morgan" required>
+                    </label>
+
+                    <label>
+                        Roll number
+                        <input id="roll-number" name="rollNumber" type="text"
+                            placeholder="e.g. 101" required>
+                    </label>
+                </div>
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <section class="summary" aria-label="Attendance summary">
+            <article class="summary-card">
+                <span class="summary-label">Total students</span>
+                <strong id="total-students">0</strong>
+            </article>
+            <article class="summary-card present-summary">
+                <span class="summary-label">Present</span>
+                <strong id="present-count">0</strong>
+            </article>
+            <article class="summary-card absent-summary">
+                <span class="summary-label">Absent</span>
+                <strong id="absent-count">0</strong>
+            </article>
+        </section>
+
+        <section class="card" aria-labelledby="student-list-heading">
+            <h2 id="student-list-heading">Student list</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Student name</th>
+                            <th scope="col">Roll number</th>
+                            <th scope="col">Attendance</th>
+                        </tr>
+                    </thead>
+                    <tbody id="student-list">
+                        <tr id="empty-message">
+                            <td colspan="3" class="empty-message">No students added yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
